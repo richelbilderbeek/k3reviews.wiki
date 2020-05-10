@@ -1,6 +1,4 @@
-# Jabbertalk
-
-K3 has a habit of using jabbertalk.
+[K3] has a habit to use jabbertalk in their songs.
 
 An incomplete list:
 
