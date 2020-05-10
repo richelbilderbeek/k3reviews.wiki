@@ -1,4 +1,4 @@
-# Richel's analysis
+This is analysis of the complete [K3](K3) work.
 
 Most songs can be categorized in three main subjects: 
  * love
@@ -6,7 +6,7 @@ Most songs can be categorized in three main subjects:
  * partying
 
 In all three categories I have favorites, but also songs I
-immediatly delete from my playlist.
+immediately delete from my playlist.
 
 The songs about love are, in my opinion, the main strength of K3: I
 enjoy the lightweightness ([Op elkaar](OpElkaar.md), [Wie zal ik een
