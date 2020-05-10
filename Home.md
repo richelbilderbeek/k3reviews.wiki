@@ -1,1 +1,1 @@
-Welcome to the k3reviews wiki!
+Welcome to the [K3] wiki!
