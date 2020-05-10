@@ -1,6 +1,6 @@
 # KKK
 
-The first K3 [formation](formation.md), consisting of:
+The first K3 [formation](formation), consisting of:
 
  * Karen
  * Kathleen
